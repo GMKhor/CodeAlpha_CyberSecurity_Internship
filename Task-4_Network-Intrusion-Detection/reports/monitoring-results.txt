@@ -1,0 +1,18 @@
+﻿Suricata Network Monitoring Test Report
+=====================================
+
+Suricata Version: 8.0.8
+Operating Mode: IDS
+Rules Loaded: 1
+Rules Failed: 0
+Packets Captured: 8729
+Packets Dropped: 0
+Packet Drop Rate: 0.00%
+Alerts Generated: 47
+Flows Processed: 495
+Monitoring Duration: Approximately 28 minutes 45 seconds
+
+Test Result: SUCCESS
+The Suricata engine successfully monitored live Wi-Fi traffic and generated alerts using the custom ICMP detection rule.
+
+Limitation: The configured rule is a broad ICMP test signature. Alerts do not represent confirmed malicious activity. Only one custom rule was loaded; a full external threat-signature ruleset was not configured.

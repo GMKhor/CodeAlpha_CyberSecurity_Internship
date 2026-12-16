@@ -1,0 +1,15 @@
+﻿Suricata Alert Log - Test Evidence
+==================================
+
+Engine: Suricata 8.0.8
+Rule SID: 1000001
+Rule Message: CodeAlpha ICMP Test Alert
+Protocol: ICMP / IPv6-ICMP
+Priority: 3
+
+Result:
+The custom ICMP detection rule successfully generated alerts during live network monitoring.
+
+Note:
+These alerts include normal ICMP and IPv6 control traffic. They are test detections, not confirmed malicious attacks.
+IP addresses have been omitted for privacy.
